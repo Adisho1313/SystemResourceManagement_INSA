@@ -1,0 +1,177 @@
+2026-11-17 10:29:16.1330 Info Registered target NLog.Targets.FileTarget(Name=auditfile)
+2026-11-17 10:29:16.1450 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-11-17 10:29:16.1450 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2026-11-17 10:29:16.1905 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 10:29:16.1905 Info Configuration initialized.
+2026-11-17 10:29:17.6245 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 10:33:20.3501 Info Shutdown() called. Logger closing...
+2026-11-17 10:33:20.3685 Info Closing old configuration.
+2026-11-17 10:33:20.3685 Info Logger has been closed down.
+2026-11-17 10:33:45.5286 Info Registered target NLog.Targets.FileTarget(Name=auditfile)
+2026-11-17 10:33:45.5410 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-11-17 10:33:45.5410 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2026-11-17 10:33:45.5648 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 10:33:45.5885 Info Configuration initialized.
+2026-11-17 10:33:45.7221 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 10:50:25.4843 Info Registered target NLog.Targets.FileTarget(Name=auditfile)
+2026-11-17 10:50:25.4982 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-11-17 10:50:25.5049 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2026-11-17 10:50:25.5436 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 10:50:25.5582 Info Configuration initialized.
+2026-11-17 10:50:25.9503 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 10:50:28.3158 Warn FileTarget(Name=auditfile): Failed to create file appender: C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\logs/srms-audit-2026-11-17.log Exception: System.IO.IOException: The process cannot access the file 'C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\logs\srms-audit-2026-11-17.log' because it is being used by another process.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   at NLog.Internal.FileAppenders.BaseFileAppender.TryCreateFileStream(Boolean allowFileSharedWriting, Int32 overrideBufferSize)
+   at NLog.Internal.FileAppenders.BaseFileAppender.TryCreateDirectoryFileStream(Boolean allowFileSharedWriting, Int32 overrideBufferSize)
+   at NLog.Internal.FileAppenders.BaseFileAppender.CreateFileStream(Boolean allowFileSharedWriting, Int32 overrideBufferSize)
+   at NLog.Internal.FileAppenders.SingleProcessFileAppender..ctor(String fileName, ICreateFileParameters parameters)
+   at NLog.Internal.FileAppenders.SingleProcessFileAppender.Factory.NLog.Internal.FileAppenders.IFileAppenderFactory.Open(String fileName, ICreateFileParameters parameters)
+   at NLog.Internal.FileAppenders.FileAppenderCache.CreateAppender(String fileName, Int32 freeSpot)
+2026-11-17 10:50:28.3731 Warn FileTarget(Name=auditfile): Failed to create file appender: C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\logs/srms-audit-2026-11-17.log Exception: System.IO.IOException: The process cannot access the file 'C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\logs\srms-audit-2026-11-17.log' because it is being used by another process.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   at NLog.Internal.FileAppenders.BaseFileAppender.TryCreateFileStream(Boolean allowFileSharedWriting, Int32 overrideBufferSize)
+   at NLog.Internal.FileAppenders.BaseFileAppender.TryCreateDirectoryFileStream(Boolean allowFileSharedWriting, Int32 overrideBufferSize)
+   at NLog.Internal.FileAppenders.BaseFileAppender.CreateFileStream(Boolean allowFileSharedWriting, Int32 overrideBufferSize)
+   at NLog.Internal.FileAppenders.SingleProcessFileAppender..ctor(String fileName, ICreateFileParameters parameters)
+   at NLog.Internal.FileAppenders.SingleProcessFileAppender.Factory.NLog.Internal.FileAppenders.IFileAppenderFactory.Open(String fileName, ICreateFileParameters parameters)
+   at NLog.Internal.FileAppenders.FileAppenderCache.CreateAppender(String fileName, Int32 freeSpot)
+2026-11-17 10:50:28.3731 Info Shutdown() called. Logger closing...
+2026-11-17 10:50:28.3731 Info Closing old configuration.
+2026-11-17 10:50:28.3798 Info Logger has been closed down.
+2026-11-17 10:51:30.4184 Info Registered target NLog.Targets.FileTarget(Name=auditfile)
+2026-11-17 10:51:30.4300 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-11-17 10:51:30.4300 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2026-11-17 10:51:30.4498 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 10:51:30.4605 Info Configuration initialized.
+2026-11-17 10:51:30.5724 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 10:51:32.2865 Warn FileTarget(Name=auditfile): Failed to create file appender: C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\logs/srms-audit-2026-11-17.log Exception: System.IO.IOException: The process cannot access the file 'C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\logs\srms-audit-2026-11-17.log' because it is being used by another process.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   at NLog.Internal.FileAppenders.BaseFileAppender.TryCreateFileStream(Boolean allowFileSharedWriting, Int32 overrideBufferSize)
+   at NLog.Internal.FileAppenders.BaseFileAppender.TryCreateDirectoryFileStream(Boolean allowFileSharedWriting, Int32 overrideBufferSize)
+   at NLog.Internal.FileAppenders.BaseFileAppender.CreateFileStream(Boolean allowFileSharedWriting, Int32 overrideBufferSize)
+   at NLog.Internal.FileAppenders.SingleProcessFileAppender..ctor(String fileName, ICreateFileParameters parameters)
+   at NLog.Internal.FileAppenders.SingleProcessFileAppender.Factory.NLog.Internal.FileAppenders.IFileAppenderFactory.Open(String fileName, ICreateFileParameters parameters)
+   at NLog.Internal.FileAppenders.FileAppenderCache.CreateAppender(String fileName, Int32 freeSpot)
+2026-11-17 10:51:32.3008 Warn FileTarget(Name=auditfile): Failed to create file appender: C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\logs/srms-audit-2026-11-17.log Exception: System.IO.IOException: The process cannot access the file 'C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\logs\srms-audit-2026-11-17.log' because it is being used by another process.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   at NLog.Internal.FileAppenders.BaseFileAppender.TryCreateFileStream(Boolean allowFileSharedWriting, Int32 overrideBufferSize)
+   at NLog.Internal.FileAppenders.BaseFileAppender.TryCreateDirectoryFileStream(Boolean allowFileSharedWriting, Int32 overrideBufferSize)
+   at NLog.Internal.FileAppenders.BaseFileAppender.CreateFileStream(Boolean allowFileSharedWriting, Int32 overrideBufferSize)
+   at NLog.Internal.FileAppenders.SingleProcessFileAppender..ctor(String fileName, ICreateFileParameters parameters)
+   at NLog.Internal.FileAppenders.SingleProcessFileAppender.Factory.NLog.Internal.FileAppenders.IFileAppenderFactory.Open(String fileName, ICreateFileParameters parameters)
+   at NLog.Internal.FileAppenders.FileAppenderCache.CreateAppender(String fileName, Int32 freeSpot)
+2026-11-17 10:51:32.3008 Info Shutdown() called. Logger closing...
+2026-11-17 10:51:32.3008 Info Closing old configuration.
+2026-11-17 10:51:32.3008 Info Logger has been closed down.
+2026-11-17 10:57:20.0208 Info Registered target NLog.Targets.FileTarget(Name=auditfile)
+2026-11-17 10:57:20.0208 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-11-17 10:57:20.0401 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2026-11-17 10:57:20.0525 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 10:57:20.0658 Info Configuration initialized.
+2026-11-17 10:57:20.1847 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:02:22.5855 Info Shutdown() called. Logger closing...
+2026-11-17 11:02:22.5855 Info Closing old configuration.
+2026-11-17 11:02:22.5855 Info Logger has been closed down.
+2026-11-17 11:04:01.2039 Info Registered target NLog.Targets.FileTarget(Name=auditfile)
+2026-11-17 11:04:01.2150 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-11-17 11:04:01.2150 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2026-11-17 11:04:01.2370 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:04:01.2522 Info Configuration initialized.
+2026-11-17 11:04:01.3588 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:17:56.0722 Info Shutdown() called. Logger closing...
+2026-11-17 11:17:56.0862 Info Closing old configuration.
+2026-11-17 11:17:56.0862 Info Logger has been closed down.
+2026-11-17 11:18:09.3030 Info Registered target NLog.Targets.FileTarget(Name=auditfile)
+2026-11-17 11:18:09.3221 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-11-17 11:18:09.3221 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2026-11-17 11:18:09.3960 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:18:09.4100 Info Configuration initialized.
+2026-11-17 11:18:09.5444 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:19:56.2680 Info Shutdown() called. Logger closing...
+2026-11-17 11:19:56.2680 Info Closing old configuration.
+2026-11-17 11:19:56.2735 Info Logger has been closed down.
+2026-11-17 11:20:06.0113 Info Registered target NLog.Targets.FileTarget(Name=auditfile)
+2026-11-17 11:20:06.0273 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-11-17 11:20:06.0350 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2026-11-17 11:20:06.0596 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:20:06.0735 Info Configuration initialized.
+2026-11-17 11:20:06.2399 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:22:32.7514 Info Shutdown() called. Logger closing...
+2026-11-17 11:22:32.7514 Info Closing old configuration.
+2026-11-17 11:22:32.7563 Info Logger has been closed down.
+2026-11-17 11:22:39.7131 Info Registered target NLog.Targets.FileTarget(Name=auditfile)
+2026-11-17 11:22:39.7243 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-11-17 11:22:39.7243 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2026-11-17 11:22:39.7443 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:22:39.7575 Info Configuration initialized.
+2026-11-17 11:22:39.8588 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:25:18.5088 Info Shutdown() called. Logger closing...
+2026-11-17 11:25:18.5088 Info Closing old configuration.
+2026-11-17 11:25:18.5088 Info Logger has been closed down.
+2026-11-17 11:25:36.4234 Info Registered target NLog.Targets.FileTarget(Name=auditfile)
+2026-11-17 11:25:36.4346 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-11-17 11:25:36.4346 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2026-11-17 11:25:36.4538 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:25:36.4670 Info Configuration initialized.
+2026-11-17 11:25:36.5888 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:27:09.4842 Info Shutdown() called. Logger closing...
+2026-11-17 11:27:09.4842 Info Closing old configuration.
+2026-11-17 11:27:09.4886 Info Logger has been closed down.
+2026-11-17 11:28:31.6957 Info Registered target NLog.Targets.FileTarget(Name=auditfile)
+2026-11-17 11:28:31.6957 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-11-17 11:28:31.7125 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2026-11-17 11:28:31.7288 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:28:31.7420 Info Configuration initialized.
+2026-11-17 11:28:31.8965 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:30:49.4875 Info Shutdown() called. Logger closing...
+2026-11-17 11:30:49.4875 Info Closing old configuration.
+2026-11-17 11:30:49.4875 Info Logger has been closed down.
+2026-11-17 11:32:05.1346 Info Registered target NLog.Targets.FileTarget(Name=auditfile)
+2026-11-17 11:32:05.1453 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-11-17 11:32:05.1453 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2026-11-17 11:32:05.1987 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:32:05.2118 Info Configuration initialized.
+2026-11-17 11:32:05.4701 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:32:05.6327 Info Shutdown() called. Logger closing...
+2026-11-17 11:32:05.6327 Info Closing old configuration.
+2026-11-17 11:32:05.6327 Info Logger has been closed down.
+2026-11-17 11:32:28.2023 Info Registered target NLog.Targets.FileTarget(Name=auditfile)
+2026-11-17 11:32:28.2131 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-11-17 11:32:28.2131 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2026-11-17 11:32:28.2323 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:32:28.2460 Info Configuration initialized.
+2026-11-17 11:32:28.3711 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:33:33.6157 Info Shutdown() called. Logger closing...
+2026-11-17 11:33:33.6157 Info Closing old configuration.
+2026-11-17 11:33:33.6157 Info Logger has been closed down.
+2026-11-17 11:33:46.7971 Info Registered target NLog.Targets.FileTarget(Name=auditfile)
+2026-11-17 11:33:46.8145 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-11-17 11:33:46.8206 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2026-11-17 11:33:46.8382 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:33:46.8492 Info Configuration initialized.
+2026-11-17 11:33:47.1593 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:37:23.7112 Info Shutdown() called. Logger closing...
+2026-11-17 11:37:23.7112 Info Closing old configuration.
+2026-11-17 11:37:23.7112 Info Logger has been closed down.
+2026-11-17 11:37:32.5222 Info Registered target NLog.Targets.FileTarget(Name=auditfile)
+2026-11-17 11:37:32.5222 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-11-17 11:37:32.5398 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2026-11-17 11:37:32.5544 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
+2026-11-17 11:37:32.5676 Info Configuration initialized.
+2026-11-17 11:37:32.7335 Info Validating config: TargetNames=auditfile, lifetimeConsole, ConfigItems=29, FilePath=C:\Users\adema\Downloads\SystemResourceManagement_INSA\SystemResourceManagement\SRMS.Web\bin\Debug\net8.0\nlog.config
